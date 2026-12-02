@@ -211,6 +211,7 @@ OpenAI Whisper is the most powerful open-source speech recognition model, but do
 | [Gradium](https://gradium.ai/) | Streaming STT with built-in semantic VAD. End-of-turn probabilities every 80ms for voice agents. | 流式 STT，内置语义 VAD，80ms 话末概率 |
 | [Palatine Speech](https://speech.palatine.ru/) | Cloud speech API for transcription, speaker diarization, sentiment analysis, and AI summarization, with an OpenAI-compatible transcription endpoint. | 云端语音 API，支持转录、说话人分离、情感分析和 AI 摘要 |
 | [Velma Transcribe (Modulate)](https://www.modulate.ai/api/speech-to-text) | Batch and streaming speech-to-text API with diarization, emotion and accent detection. Commercial hosted API. | 商业托管的批量与流式语音识别 API，内置说话人分离、情绪与口音检测 |
+| [Saidwire Wire-1](https://saidwire.com/developers) | English-only real-time streaming STT API for voice agents. 22 ms p95 time to final on the Coval STT benchmark (7 days to Dec 1, 2026); Pipecat and LiveKit plugins, open-source [starter](https://github.com/SaidwireLLC/saidwire-voice-survey-starter). Commercial hosted API. | 面向语音智能体的英语实时流式 STT 商业 API，提供 Pipecat、LiveKit 插件与开源入门示例 |
 
 ---
 
